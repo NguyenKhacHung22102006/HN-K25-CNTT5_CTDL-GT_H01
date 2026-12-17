@@ -5,7 +5,7 @@
 - **Lớp:**CNTT5
 - **Link repository:**
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** Copilot SDK
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** Không có
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** (https://chatgpt.com/share/6b236da3-a914-83ec-9ffd-f629efaebc9c)
 
 ## 4.6. Máy rời hàng chờ
 
